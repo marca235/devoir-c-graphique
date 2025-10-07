@@ -1,0 +1,15 @@
+C:\Users\mande\source\repos\Devoir\Devoir\bin\Debug\Devoir.exe.config
+C:\Users\mande\source\repos\Devoir\Devoir\bin\Debug\Devoir.exe
+C:\Users\mande\source\repos\Devoir\Devoir\bin\Debug\Devoir.pdb
+C:\Users\mande\source\repos\Devoir\Devoir\obj\Debug\Devoir.csproj.AssemblyReference.cache
+C:\Users\mande\source\repos\Devoir\Devoir\obj\Debug\Devoir.Form1.resources
+C:\Users\mande\source\repos\Devoir\Devoir\obj\Debug\Devoir.Form2.resources
+C:\Users\mande\source\repos\Devoir\Devoir\obj\Debug\Devoir.Properties.Resources.resources
+C:\Users\mande\source\repos\Devoir\Devoir\obj\Debug\Devoir.csproj.GenerateResource.cache
+C:\Users\mande\source\repos\Devoir\Devoir\obj\Debug\Devoir.csproj.CoreCompileInputs.cache
+C:\Users\mande\source\repos\Devoir\Devoir\obj\Debug\Devoir.exe
+C:\Users\mande\source\repos\Devoir\Devoir\obj\Debug\Devoir.pdb
+C:\Users\mande\source\repos\Devoir\Devoir\obj\Debug\Devoir.exe.config
+C:\Users\mande\source\repos\Devoir\Devoir\obj\Debug\Devoir.Articles.resources
+C:\Users\mande\source\repos\Devoir\Devoir\obj\Debug\Devoir.Commandes.resources
+C:\Users\mande\source\repos\Devoir\Devoir\obj\Debug\Devoir.Clients.resources
